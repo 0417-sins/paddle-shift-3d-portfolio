@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>破界匹克球 · PADDLE SHIFT 3D — 作品展示站与 Tripo 3D 在线展厅</title>
+  <meta name="description" content="《破界匹克球 · PADDLE SHIFT 3D》在线作品展示站：涵盖 38 枚 Tripo Studio 3D 实模在线 360° 交互查看、实机对局与模型转台演示视频、11 幕全流程实机高清截图及完整技术设计文档。" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- Sticky Top Nav -->
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img src="assets/img/hero_emblem.webp" alt="破界匹克球徽标" />
+        <div>
+          破界匹克球
+          <span class="brand-sub">PADDLE SHIFT 3D</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#videos">演示视频</a>
+        <a href="#studio-3d">38 枚 3D 在线展厅</a>
+        <a href="#tripo-renders">Tripo 渲染总览</a>
+        <a href="#screenshots">实机高清截图</a>
+        <a href="#docs">设计文档与手册</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="btn-copy-link" type="button" class="btn-copy">🔗 复制本页链接</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <div class="hero-badge">🏆 3D 体育竞技独立游戏 · 全流程作品附件展示站</div>
+            <h1 class="hero-title">破界匹克球</h1>
+            <div class="hero-en">PADDLE SHIFT 3D · PORTFOLIO SHOWCASE</div>
+            <p class="hero-desc">
+              以 <strong>70% 真实匹克球三维物理与官方规则 + 30% 街机超频绝技与高饱和潮玩美学</strong> 为核心打造。全作落地 <strong>38 枚 Tripo Studio 真实 PBR 3D 模型</strong>、四座 360° 环绕欢呼主题体育馆、65/78 骨骼人物跑跳与 13 骨悬浮机甲零穿模握拍体系，并通过全部 81 项自动化工程回归测试。
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" href="#studio-3d">🧊 38 枚 3D 在线展厅</a>
+              <a class="btn btn-coral" href="#videos">▶ 观看演示视频</a>
+              <a class="btn btn-ghost" href="assets/docs/paddle-shift-3d-portfolio.pdf" target="_blank" rel="noopener">📄 展示手册 PDF</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-chip">
+                <span class="stat-val">38 枚</span>
+                <span class="stat-label">Tripo 真实建模</span>
+              </div>
+              <div class="stat-chip">
+                <span class="stat-val coral">4 座</span>
+                <span class="stat-label">360° 主题体育馆</span>
+              </div>
+              <div class="stat-chip">
+                <span class="stat-val violet">168 席</span>
+                <span class="stat-label">GPU 欢呼观众</span>
+              </div>
+              <div class="stat-chip">
+                <span class="stat-val emerald">81 / 81</span>
+                <span class="stat-label">自动测试全通过</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" data-lightbox-group="hero">
+            <div class="hero-frame"
+                 data-lb-src="assets/img/screens/s11.webp"
+                 data-lb-title="3D 体育馆实机对决画面"
+                 data-lb-caption="360° 围合观众看台、顶部计分板与双解说员席、脚下流线瞄准箭头及悬浮机甲实战挥拍。">
+              <img src="assets/img/screens/s11.webp" alt="破界匹克球 3D 体育馆实机画面" />
+              <div class="hero-frame-tag">✨ 点击放大查看 1440×900 实机高清原图</div>
+            </div>
+            <img class="hero-emblem-float" src="assets/img/hero_emblem.webp" alt="PADDLE SHIFT 3D 徽章" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Videos -->
+    <section id="videos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">01 · DEMO VIDEOS</div>
+            <h2 class="section-title">实机对局与 Tripo 3D 实模演示视频</h2>
+            <p class="section-sub">两段 720P H.264 高清录屏直接在线播放，快速浏览 3D 球场实战手感与 Tripo 建模质感。</p>
+          </div>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-player-wrap">
+              <video controls playsinline preload="metadata" poster="assets/img/posters/gameplay.webp">
+                <source src="assets/videos/demo_gameplay.mp4" type="video/mp4" />
+                您的浏览器暂不支持 HTML5 视频播放。
+              </video>
+            </div>
+            <div class="video-card-body">
+              <div class="video-card-top">
+                <h3 class="video-card-title">3D 体育馆实机对局演示</h3>
+                <span class="video-badge coral">1280×720 · 实机录屏</span>
+              </div>
+              <p class="video-card-desc">完整展示 360° 体育馆赛场、脚下地面瞄准箭头蓄力发球、正反手挥拍击球、悬浮机甲 BOSS 对拉与顶部计分板/双解说员实时播报。</p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-player-wrap">
+              <video controls playsinline preload="metadata" poster="assets/img/posters/turntable.webp">
+                <source src="assets/videos/demo_3d_turntable.mp4" type="video/mp4" />
+                您的浏览器暂不支持 HTML5 视频播放。
+              </video>
+            </div>
+            <div class="video-card-body">
+              <div class="video-card-top">
+                <h3 class="video-card-title">Tripo 3D 实模精选 360° 转台展演</h3>
+                <span class="video-badge">1280×720 · PBR 实模</span>
+              </div>
+              <p class="video-card-desc">直接加载真实 <code>.glb</code> 模型在 Three.js RoomEnvironment PBR 摄影棚光照下 360° 旋转呈现主角、悬浮机甲、PCA 扶正球拍、主裁与冠军奖杯。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Live Interactive 3D Studio -->
+    <section id="studio-3d" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">02 · INTERACTIVE 3D STUDIO</div>
+            <h2 class="section-title">38 枚 Tripo 3D 实模在线交互展厅</h2>
+            <p class="section-sub">点击下方任意角色、机甲、专属球拍或体育馆地标，直接实时加载真实 <code>.glb</code> 模型；支持 360° 拖拽旋转、滚轮缩放、切换三套光照、开启拓扑线框与 2D 原画对照。</p>
+          </div>
+        </div>
+
+        <div class="studio-shell">
+          <div class="filter-bar">
+            <div class="filter-pills">
+              <button type="button" class="filter-pill active" data-cat-filter="all">全部 38 枚</button>
+              <button type="button" class="filter-pill" data-cat-filter="hero">全明星主角 (6)</button>
+              <button type="button" class="filter-pill" data-cat-filter="boss">大师杯机甲 (4)</button>
+              <button type="button" class="filter-pill" data-cat-filter="paddle">专属本命球拍 (10)</button>
+              <button type="button" class="filter-pill" data-cat-filter="prop">观众·主裁·道具 (10)</button>
+              <button type="button" class="filter-pill" data-cat-filter="landmark">大屏与四大馆地标 (8)</button>
+            </div>
+            <div class="studio-step-btns">
+              <button type="button" id="btn-prev-model" class="step-btn">← 上一个</button>
+              <button type="button" id="btn-next-model" class="step-btn">下一个 →</button>
+            </div>
+          </div>
+
+          <div class="studio-layout">
+            <!-- Left 3D WebGL Viewport -->
+            <div id="studio-stage-wrap" class="studio-stage-wrap" data-theme="studio">
+              <div class="studio-hud-top">
+                <div class="studio-title-chip">
+                  <h3>
+                    <span id="model-info-name">糯米团</span>
+                    <span id="model-info-cat" class="cat-pill cat-hero">全明星主角</span>
+                  </h3>
+                  <p id="model-info-sub">冰蓝弧线柴犬 · 全明星主角</p>
+                </div>
+                <div class="studio-hint-badge">🖱️ 拖拽 360° 旋转 · 滚轮缩放</div>
+              </div>
+
+              <div id="studio-canvas-host" class="studio-canvas-host"></div>
+
+              <!-- 2D Concept Art PiP -->
+              <div id="studio-concept-pip" class="studio-concept-pip" title="点击放大查看 2D 纯白底输入原画">
+                <img id="studio-concept-img" src="assets/img/concepts/full/momo.webp" alt="2D 概念原画" />
+                <span>2D 输入原画 🔍</span>
+              </div>
+
+              <!-- Loading Overlay -->
+              <div id="studio-loading" class="studio-loading visible">
+                <div class="spinner"></div>
+                <div class="progress-track">
+                  <div id="studio-progress-fill" class="progress-fill"></div>
+                </div>
+                <div id="studio-loading-text" class="loading-text">正在初始化 3D 展厅...</div>
+              </div>
+
+              <!-- Bottom Controls -->
+              <div class="studio-toolbar">
+                <div class="toolbar-group">
+                  <button type="button" id="btn-toggle-rotate" class="tool-btn active">↻ 自动旋转</button>
+                  <button type="button" id="btn-reset-cam" class="tool-btn">⌖ 重置视角</button>
+                  <button type="button" id="btn-cycle-theme" class="tool-btn">☀ 棚拍柔光</button>
+                  <button type="button" id="btn-toggle-wire" class="tool-btn">🕸 拓扑线框</button>
+                  <button type="button" id="btn-toggle-pip" class="tool-btn active">🖼 原画对照</button>
+                </div>
+                <a id="btn-download-glb" class="tool-btn dl" href="assets/models/momo.glb" download="momo.glb">⬇ 下载原始 .glb</a>
+              </div>
+            </div>
+
+            <!-- Right Sidebar: Real Stats + 38 Model Tiles -->
+            <aside class="studio-sidebar">
+              <div class="model-spec-card">
+                <div class="model-spec-grid">
+                  <div class="spec-cell">
+                    <span class="spec-k">真实三角面数</span>
+                    <span id="model-info-tris" class="spec-v">24,310</span>
+                  </div>
+                  <div class="spec-cell">
+                    <span class="spec-k">网格顶点数</span>
+                    <span id="model-info-verts" class="spec-v">14,896</span>
+                  </div>
+                  <div class="spec-cell">
+                    <span class="spec-k">骨骼 / 校准方式</span>
+                    <span id="model-info-rig" class="spec-v">65 骨官方绑骨</span>
+                  </div>
+                  <div class="spec-cell">
+                    <span class="spec-k">GLB 文件体积</span>
+                    <span id="model-info-size" class="spec-v">2.52 MB</span>
+                  </div>
+                </div>
+                <p id="model-info-desc" class="model-spec-desc">高弧线控球型全明星，搭配奶油气泡拍释放冰面滑道绝技</p>
+              </div>
+
+              <div id="studio-model-grid" class="model-grid-scroll" aria-label="38 枚 3D 模型选单"></div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Tripo PBR Render Plates + 2D Concepts -->
+    <section id="tripo-renders" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">03 · TRIPO 3D PIPELINE PLATES</div>
+            <h2 class="section-title">全套 38 枚 Tripo 3D 棚拍总览与 2D→3D 管线对照</h2>
+            <p class="section-sub">全部 5 张 2400px 高清 PBR 实模棚拍展板，一目了然审视全量角色、机甲、球拍、观众、地标与 2D 概念原画的还原一致性。</p>
+          </div>
+        </div>
+
+        <div class="plates-grid" data-lightbox-group="renders">
+          <article class="plate-card featured"
+                   data-lb-src="assets/img/renders/r05.webp"
+                   data-lb-title="2D 纯白底概念原画 → Tripo Studio 3D 实模对比展示"
+                   data-lb-caption="展示从统一画风 2D 纯白底原画生成 PBR 3D 实模并完成自动尺度/朝向校准的全链路保真效果。">
+            <div class="plate-img-wrap">
+              <img src="assets/img/renders/r05_preview.webp" alt="2D 概念原画转 Tripo 3D 实模对比展示" loading="lazy" />
+            </div>
+            <div class="plate-footer">
+              <div>
+                <h3>05 · 2D 概念原画 → Tripo 3D 实模管线对照</h3>
+                <p>统一高饱和潮玩艺术语言 · 零风格断裂 · 高保真工业化图生 3D 管线验证</p>
+              </div>
+              <span class="zoom-chip">放大原图 🔍</span>
+            </div>
+          </article>
+
+          <article class="plate-card"
+                   data-lb-src="assets/img/renders/r01.webp"
+                   data-lb-title="全明星主角与大师杯悬浮机甲 · 10 款 Tripo 实模渲染"
+                   data-lb-caption="6 位 65/78 骨骼全明星可选角色 + 4 台运行时 13 骨悬浮机甲 BOSS（24.3k ~ 24.9k 三角面）。">
+            <div class="plate-img-wrap">
+              <img src="assets/img/renders/r01_preview.webp" alt="10 款主角与机甲 Tripo 实模渲染" loading="lazy" />
+            </div>
+            <div class="plate-footer">
+              <div>
+                <h3>01 · 6 位全明星主角与 4 台大师杯机甲 BOSS</h3>
+                <p>24.3k ~ 24.9k 面 · 全身骨骼跑跳 + 13 骨机械指零穿模握拍</p>
+              </div>
+              <span class="zoom-chip">放大 🔍</span>
+            </div>
+          </article>
+
+          <article class="plate-card"
+                   data-lb-src="assets/img/renders/r02.webp"
+                   data-lb-title="专属本命核心球拍 · 10 款 Tripo 实模渲染"
+                   data-lb-caption="10 把专属本命核心拍（11.0k ~ 12.0k 三角面），经 3D PCA 主轴特征分解自动扶正至 0.0° 竖直并归一化至 0.40m。">
+            <div class="plate-img-wrap">
+              <img src="assets/img/renders/r02_preview.webp" alt="10 款专属本命核心球拍 Tripo 实模渲染" loading="lazy" />
+            </div>
+            <div class="plate-footer">
+              <div>
+                <h3>02 · 10 把专属本命核心球拍（3D PCA 自动扶正）</h3>
+                <p>11.0k ~ 12.0k 面 · 角色 1:1 专属绑定 · 握柄锁形安全放大</p>
+              </div>
+              <span class="zoom-chip">放大 🔍</span>
+            </div>
+          </article>
+
+          <article class="plate-card"
+                   data-lb-src="assets/img/renders/r03.webp"
+                   data-lb-title="赛场观众、主裁与核心设施 · 10 款 Tripo 实模渲染"
+                   data-lb-caption="3 款 3.9k 低模欢呼观众（GPU 实例化 168 席）、12 骨屈膝端坐裁判、高脚椅、发球机、OBB 摆正长椅、广告牌、冠军金杯与 40 孔匹克球。">
+            <div class="plate-img-wrap">
+              <img src="assets/img/renders/r03_preview.webp" alt="10 款观众主裁与核心道具 Tripo 实模渲染" loading="lazy" />
+            </div>
+            <div class="plate-footer">
+              <div>
+                <h3>03 · 观众、端坐主裁、发球机与冠军金杯（10 款）</h3>
+                <p>低模 168 席看台实例化 + 12 骨屈膝追球裁判 + OBB 摆正长椅</p>
+              </div>
+              <span class="zoom-chip">放大 🔍</span>
+            </div>
+          </article>
+
+          <article class="plate-card"
+                   data-lb-src="assets/img/renders/r04.webp"
+                   data-lb-title="北看台巨型计分屏与四大馆专属地标 · 8 款 Tripo 实模渲染"
+                   data-lb-caption="含巨型弧面计分屏、三阶领奖台、遮阳伞、花簇景观树以及四大体育馆专属地标（椰子树、立柱宫灯、红土圣火柱、赛博光环门）。">
+            <div class="plate-img-wrap">
+              <img src="assets/img/renders/r04_preview.webp" alt="8 款计分屏与四大馆地标 Tripo 实模渲染" loading="lazy" />
+            </div>
+            <div class="plate-footer">
+              <div>
+                <h3>04 · 巨型计分屏与四大主题场馆专属地标（8 款）</h3>
+                <p>11.3k ~ 14.9k 面 · 一馆一景高饱和地标建筑群</p>
+              </div>
+              <span class="zoom-chip">放大 🔍</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Collapsible 38 Concept Art Grid -->
+        <div class="concepts-bar">
+          <button id="btn-toggle-concepts" type="button" class="btn btn-ghost">展开查看全部 38 张 Tripo 纯白底输入原画 ▼</button>
+          <div id="concepts-collapse" class="concepts-collapse">
+            <div id="concept-art-grid" class="concept-art-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 11 Live Screenshots -->
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">04 · IN-GAME SCREENSHOTS</div>
+            <h2 class="section-title">全流程游戏实机高清截图（11 幕全览）</h2>
+            <p class="section-sub">全部截取自 1440×900 生产构建实机画面，呈现从开场 3D 标题、模式大厅、3D 持拍选角台到 360° 体育馆实战的完整商业级界面链路。点击任意画面进入大图灯箱。</p>
+          </div>
+        </div>
+
+        <div class="screens-grid" data-lightbox-group="screens">
+          <article class="screen-card wide"
+                   data-lb-src="assets/img/screens/s01.webp"
+                   data-lb-title="01 · 开场动态 3D 标题封面"
+                   data-lb-caption="极简沉浸首屏设计：实时 3D 体育馆远景运镜 + 高饱和 3D 立体徽标与大圆角开始按钮。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s01_thumb.webp" alt="开场动态 3D 标题封面" loading="lazy" />
+              <span class="screen-num">01 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>开场动态 3D 标题封面</h3>
+              <p>实时 3D 体育馆动态背景 + 极简高辨识度主视觉徽标与入口按钮</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s02.webp"
+                   data-lb-title="02 · 游戏主大厅（四大玩法模式）"
+                   data-lb-caption="层级清晰的二级主大厅：破界大师杯、世界巡回赛、试炼与训练、图鉴四大模块大圆角一体视觉。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s02_thumb.webp" alt="游戏主大厅四大模式" loading="lazy" />
+              <span class="screen-num">02 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>游戏主大厅 · 四大玩法模式</h3>
+              <p>大师杯、世界巡回赛、试炼与训练、图鉴清晰分层呈现</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s03.webp"
+                   data-lb-title="03 · 破界大师杯（3D 机甲 BOSS 对决赛程）"
+                   data-lb-caption="4 站单败晋级超频锦标赛：依次迎战零号·白星、翠影·疾风号、星冕·薇拉与曜星·V型实时 3D 悬浮机甲模型。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s03_thumb.webp" alt="破界大师杯机甲赛程" loading="lazy" />
+              <span class="screen-num">03 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>破界大师杯 · 机甲 BOSS 赛程</h3>
+              <p>实时 3D 悬浮机甲模型展示 · R1 白星 → R2 疾风号 → R3 薇拉 → R4 曜星</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s04.webp"
+                   data-lb-title="04 · 世界巡回赛（四座主题体育馆）"
+                   data-lb-caption="纯粹标准匹克球 4 站巡回赛：阳光海滨公园、国潮竹韵庭院、炽阳红土大满贯馆与星霓引力天台。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s04_thumb.webp" alt="世界巡回赛四座场馆" loading="lazy" />
+              <span class="screen-num">04 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>世界巡回赛 · 四座主题体育馆</h3>
+              <p>零技能纯粹竞技 4 站巡回，每座场馆配独立定制地标与光影氛围</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s05.webp"
+                   data-lb-title="05 · 试炼与训练营"
+                   data-lb-caption="集成 5 关专项战术试炼（15 星评定）与 5 球路智能发球机自由训练馆，先选训练内容再选英雄入场。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s05_thumb.webp" alt="试炼与训练营" loading="lazy" />
+              <span class="screen-num">05 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>试炼与训练营</h3>
+              <p>5 关专项战术试炼 + 智能发球机多球路实验室一体化入口</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s06.webp"
+                   data-lb-title="06 · 图鉴 · 3D 主角持拍旋转展台"
+                   data-lb-caption="角色与唯一本命核心球拍一体化绑定，360° 实时拖拽旋转检视掌心闭拳零穿模握姿。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s06_thumb.webp" alt="图鉴 3D 主角持拍展台" loading="lazy" />
+              <span class="screen-num">06 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>图鉴 · 3D 主角持拍旋转展台</h3>
+              <p>全明星角色掌心闭拳零穿模持拍，支持 360° 实时旋转观察</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s07.webp"
+                   data-lb-title="07 · 图鉴 · 3D 悬浮机甲 BOSS 持拍展台"
+                   data-lb-caption="大师杯专属机甲 BOSS 档案：自研 13 骨独立机械手指稳握本命机甲拍，禁选仅作高阶对手登场。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s07_thumb.webp" alt="图鉴 3D 机甲 BOSS 持拍展台" loading="lazy" />
+              <span class="screen-num">07 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>图鉴 · 3D 机甲 BOSS 持拍展台</h3>
+              <p>13 骨悬浮机甲独立机械指扣握球拍，360° 零穿模实模呈现</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s08.webp"
+                   data-lb-title="08 · 出战选角 · 3D 全明星英雄台"
+                   data-lb-caption="赛前 3D 英雄出战界面：实时旋转浏览 6 位可选角色与专属本命球拍参数、绝技特色并一键开赛。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s08_thumb.webp" alt="出战选角 3D 英雄台" loading="lazy" />
+              <span class="screen-num">08 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>出战选角 · 3D 全明星英雄台</h3>
+              <p>实时 3D 持拍模型 + 球拍特性面板，一键进入匹配赛场</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s09.webp"
+                   data-lb-title="09 · 赛前 VS 斜切对撞加载页"
+                   data-lb-caption="高张力动态斜切分割构图，精准对齐斜线呈现双方对阵信息、本命球拍与赛事进度。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s09_thumb.webp" alt="赛前 VS 斜切对撞加载页" loading="lazy" />
+              <span class="screen-num">09 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>赛前 VS 斜切对撞加载页</h3>
+              <p>高饱和动态斜切双栏对决构图，强化大师杯与巡回赛开赛仪式感</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s10.webp"
+                   data-lb-title="10 · 3D 体育馆实战 · 计分板与双解说席"
+                   data-lb-caption="广播级大号顶部计分板与齐平双解说员（团子主播 / 糯米分析官）动态滚动播报栏，背景贴图一体化融入。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s10_thumb.webp" alt="3D 体育馆计分板与双解说席" loading="lazy" />
+              <span class="screen-num">10 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>3D 体育馆 · 计分板与双解说席</h3>
+              <p>顶部比分条下方齐平集成双解说员头像与实时战况滚动播报</p>
+            </div>
+          </article>
+
+          <article class="screen-card"
+                   data-lb-src="assets/img/screens/s11.webp"
+                   data-lb-title="11 · 3D 体育馆实战 · 动态挥拍与发球对决"
+                   data-lb-caption="脚下流线一体化光绘地面瞄准箭头实时指示朝向、蓄力与绿区甜点，配合正反手网球级挥拍与 168 席观众助威。">
+            <div class="screen-thumb">
+              <img src="assets/img/screens/s11_thumb.webp" alt="3D 体育馆动态挥拍与发球对决" loading="lazy" />
+              <span class="screen-num">11 / 11</span>
+            </div>
+            <div class="screen-body">
+              <h3>3D 体育馆 · 动态挥拍与发球对决</h3>
+              <p>流线地面瞄准箭头 + 严格正反手挥拍 + 360° 观众看台与端坐主裁</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Documents & PDFs -->
+    <section id="docs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">05 · DOCUMENTATION & ENGINEERING REPORT</div>
+            <h2 class="section-title">设计文档、3D 管线清单与作品手册下载</h2>
+            <p class="section-sub">支持直接在线查阅核心设计方案、全量 38 枚模型网格参数表与 81 项自动化验收明细，也可一键打开或下载精装 PDF 文档。</p>
+          </div>
+        </div>
+
+        <!-- PDF Downloads -->
+        <div class="pdf-cards">
+          <div class="pdf-card">
+            <div class="pdf-card-info">
+              <h3>📘 作品总览与展示手册（A4 横版精装 PDF）</h3>
+              <p>11 页全彩横向排布，精选实机高清画面、全部 38 枚 Tripo 3D 实模 PBR 渲染展板、2D→3D 对比及核心工程亮点，适合快速翻阅或存档打印。</p>
+              <div class="pdf-meta">
+                <span>11 页 A4 横版</span> · <span>4.50 MB</span> · <span>高清矢量排版</span>
+              </div>
+            </div>
+            <div class="pdf-actions">
+              <a class="btn btn-primary" href="assets/docs/paddle-shift-3d-portfolio.pdf" target="_blank" rel="noopener">在线阅读</a>
+              <a class="btn btn-ghost" href="assets/docs/paddle-shift-3d-portfolio.pdf" download="破界匹克球_作品总览与展示手册.pdf">下载 PDF</a>
+            </div>
+          </div>
+
+          <div class="pdf-card">
+            <div class="pdf-card-info">
+              <h3>💬 研发创作全过程实录（纯净图文版 PDF）</h3>
+              <p>精选 55 轮核心玩法策划、视觉风格迭代、3D 建模与握拍攻关对话及 143 张原画/实机过程图，完整还原从零到成品的演进脉络。</p>
+              <div class="pdf-meta">
+                <span>64 页图文实录</span> · <span>10.15 MB</span> · <span>已全文脱敏</span>
+              </div>
+            </div>
+            <div class="pdf-actions">
+              <a class="btn btn-primary" href="assets/docs/paddle-shift-3d-devlog.pdf" target="_blank" rel="noopener">在线阅读</a>
+              <a class="btn btn-ghost" href="assets/docs/paddle-shift-3d-devlog.pdf" download="破界匹克球_完整聊天记录_纯净图文版.pdf">下载 PDF</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Structured Online Doc Tabs -->
+        <div class="docs-shell">
+          <div class="docs-tabs" role="tablist">
+            <button type="button" class="doc-tab-btn active" data-doc-tab="overview">01 · 项目总览与核心设计</button>
+            <button type="button" class="doc-tab-btn" data-doc-tab="pipeline">02 · Tripo 3D 管线与 38 枚模型清单</button>
+            <button type="button" class="doc-tab-btn" data-doc-tab="qa">03 · 自动化测试与工程验收报告</button>
+          </div>
+
+          <!-- Tab 1: Overview -->
+          <div class="doc-panel active" data-doc-panel="overview">
+            <div class="doc-grid-2">
+              <div class="doc-feature-box">
+                <h4>⚡ 六大物理与手感铁律</h4>
+                <ul>
+                  <li><strong>鼠标只控水平方向</strong>：地面射线归一化朝向，严禁将鼠标位置当作必达落点。</li>
+                  <li><strong>蓄力与时机决定球质</strong>：脚下地面箭头「甜点绿区」松手决定初速、散射收敛与聚能收益。</li>
+                  <li><strong>球型与自旋真实耦合</strong>：抽球、下旋放短、越顶高吊、香蕉侧旋、起跳暴扣独立物理驱动。</li>
+                  <li><strong>1/120s 确定性三维积分</strong>：实战模拟、AI 预判与落点提示共用无副作用核心步进，误差为零。</li>
+                  <li><strong>真实拍面接触 + 公平 AI</strong>：严禁远程吸球，AI 与玩家共享同一物理上限与裁判规则机。</li>
+                </ul>
+              </div>
+
+              <div class="doc-feature-box">
+                <h4>🏟 四大玩法模式与 360° 场馆生态</h4>
+                <ul>
+                  <li><strong>破界大师杯</strong>：开启专属球拍绝技与场地机关，依次迎战 4 位悬浮机甲 BOSS（白星 → 疾风号 → 薇拉 → 曜星）。</li>
+                  <li><strong>世界巡回赛</strong>：零技能纯粹标准匹克球 4 站巡回赛，检验基本功与战术节奏。</li>
+                  <li><strong>试炼与训练</strong>：5 关专项战术试炼（15 星评定）+ 5 球路智能发球机物理实验室。</li>
+                  <li><strong>图鉴系统</strong>：10 位选手与本命球拍 360° 持拍展台、四大场馆档案、战术手册与 18 枚勋章墙。</li>
+                  <li><strong>技术架构</strong>：TypeScript 5 + Vite 7 + Three.js 0.174 + React 19 + Vitest 3 + Web Audio 全程序化音效。</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="table-scroll">
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th>主题体育馆</th>
+                    <th>视觉配色与氛围</th>
+                    <th>专属 Tripo 3D 地标</th>
+                    <th>大师杯场地机关</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>阳光海滨公园</strong></td>
+                    <td>晴空钴蓝 + 珊瑚橙禁区 + 碧海椰林</td>
+                    <td>阳光海滨椰子树（<code>scene_palm.glb</code>）</td>
+                    <td>海风顺流带（冲刺恢复加速）</td>
+                  </tr>
+                  <tr>
+                    <td><strong>国潮竹韵庭院</strong></td>
+                    <td>翡翠翠竹 + 朱红宫灯 + 东方亭台</td>
+                    <td>国潮立柱宫灯（<code>scene_lantern.glb</code>）</td>
+                    <td>穿堂竹风（横向气动微扰）</td>
+                  </tr>
+                  <tr>
+                    <td><strong>炽阳红土大满贯馆</strong></td>
+                    <td>高饱和大满贯红土 + 皇家蓝外沿</td>
+                    <td>红土黄金圣火柱（<code>scene_torch.glb</code>）</td>
+                    <td>烈阳热风涡（抬升球路弹跳）</td>
+                  </tr>
+                  <tr>
+                    <td><strong>星霓引力天台</strong></td>
+                    <td>赛博紫金夜景 + 霓虹加速轨道</td>
+                    <td>赛博加速光环门（<code>scene_neon_ring.glb</code>）</td>
+                    <td>低重力加速区（球速增幅）</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 2: 3D Pipeline & 38 Models Table -->
+          <div class="doc-panel" data-doc-panel="pipeline">
+            <div class="doc-grid-2">
+              <div class="doc-feature-box">
+                <h4>📐 3D PCA 球拍扶正与握柄锁形缩放</h4>
+                <ul>
+                  <li>对 AI 图生 3D 存在倾斜角的球拍执行顶点协方差矩阵特征值分解（Jacobi 3×3），自动扶正至 <strong>0.0° 竖直</strong>并归一化至 <code>0.40m</code>。</li>
+                  <li>大拍面辅助模式下采用安全缩放算法，严格锁定拍喉以下握柄几何零变形，彻底杜绝穿手穿掌。</li>
+                </ul>
+              </div>
+              <div class="doc-feature-box">
+                <h4>🤖 双向三射线零穿模闭拳与正反手求解</h4>
+                <ul>
+                  <li>为 6 位主角（65/78 骨）与 4 台悬浮机甲（自研 <strong>13 骨独立机械指骨</strong>）实时求解闭拳握拍，全动作 <strong>0.0mm 穿模、贴掌间隙 &lt; 5mm</strong>。</li>
+                  <li>结合 Swing-Twist 前臂旋前/旋后分解与 OBB 空间校准，实现球在右侧正手鞭打、球在左侧反手转体挥拍以及 12 骨屈膝端坐追球主裁。</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="table-scroll">
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th class="num">#</th>
+                    <th>资产名称</th>
+                    <th>分类</th>
+                    <th>模型文件</th>
+                    <th class="num">三角面数</th>
+                    <th class="num">顶点数</th>
+                    <th>骨骼 / 工程校准</th>
+                    <th class="num">体积</th>
+                  </tr>
+                </thead>
+                <tbody id="models-spec-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 3: QA & Engineering Report -->
+          <div class="doc-panel" data-doc-panel="qa">
+            <div class="pass-banner">
+              <div>
+                <strong>✓ 全量工程回归验收 100% 通过</strong>
+                <div style="font-size:13px;color:#475569;margin-top:2px;">Vitest v3.2.7 自动化测试 · TypeScript 严格检查 0 错误 · Vite v7.3.8 生产构建 0 错误 · 38 / 38 GLB 资产无损校验</div>
+              </div>
+              <span class="video-badge">81 / 81 TESTS PASSED</span>
+            </div>
+
+            <div class="table-scroll">
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th class="num">#</th>
+                    <th>测试套件</th>
+                    <th class="num">通过用例</th>
+                    <th>核心验证范围</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td class="num">01</td><td><code>courtClassification.test.ts</code></td><td class="num">2 / 2</td><td>标准球网高度插值、界内 / Kitchen 非截击区 / 压线 / 出界分区判定</td></tr>
+                  <tr><td class="num">02</td><td><code>physics.test.ts</code></td><td class="num">5 / 5</td><td>二次方风阻、马格努斯自旋下坠、40 m/s 高速 CCD 防穿网穿地、30/60/144fps 帧率无关与轨迹预测零误差</td></tr>
+                  <tr><td class="num">03</td><td><code>controlsAndShots.test.ts</code></td><td class="num">19 / 19</td><td>WASD 归一化、鼠标距离不改力度、蓄力甜点收敛、超距挥空、Q 取消、起跳扣杀、放短刹停与越顶高吊</td></tr>
+                  <tr><td class="num">04</td><td><code>matchRules.test.ts</code></td><td class="num">7 / 7</td><td>11 分制、每球/发球得分切换、偶右奇左站位、两跳规则、Kitchen 截击与惯性踩线判罚</td></tr>
+                  <tr><td class="num">05</td><td><code>difficultyAndAi.test.ts</code></td><td class="num">8 / 8</td><td>三档难度区分、AI 合法发球与连续多拍对打、简单模式地面三色圈物理校验</td></tr>
+                  <tr><td class="num">06</td><td><code>audioAndEffects.test.ts</code></td><td class="num">4 / 4</td><td>Web Audio 无声环境安全调用、球型丝带拖尾样式区分、镜头微震复位零朝向漂移</td></tr>
+                  <tr><td class="num">07</td><td><code>curveDiveAndCampaign.test.ts</code></td><td class="num">4 / 4</td><td>香蕉侧旋横向偏移、鱼跃扑救回能、破界大师杯与世界巡回赛晋级流转</td></tr>
+                  <tr><td class="num">08</td><td><code>surgeAndHazards.test.ts</code></td><td class="num">5 / 5</td><td>心流感知子弹时间慢放、满能破界绝技、护盾破防与四大体育馆机关物理响应</td></tr>
+                  <tr><td class="num">09</td><td><code>groundArrowAndSignatureLoadout.test.ts</code></td><td class="num">7 / 7</td><td>脚下地面箭头绿区甜点收敛、角色与唯一本命核心球拍一体化绑定</td></tr>
+                  <tr><td class="num">10</td><td>核心交互与界面回归套件</td><td class="num">6 / 6</td><td>输入防吞键、挂起局状态保护、弹窗层级、试炼通关判定与全中文术语回归</td></tr>
+                  <tr><td class="num">11</td><td><code>careerAndUiSystem.test.ts</code></td><td class="num">9 / 9</td><td>生涯存档、18 枚勋章解锁、双解说员赛况播报、四大模式入口与机甲 BOSS 禁选锁定</td></tr>
+                  <tr><td class="num">12</td><td><code>tripoGlbCalibration.test.ts</code></td><td class="num">5 / 5</td><td><strong>全量 38 枚真实 .glb 解析</strong>：6 主角与 4 机甲骨骼跑跳握拍、13 骨独立指骨闭拳、展示台与 7 动作零穿模、10 球拍扶正与 18 道具空间校准</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <strong>破界匹克球 · PADDLE SHIFT 3D</strong> — 作品展示与 Tripo 3D 资产在线展厅<br />
+      全部 38 枚 Tripo Studio 3D 模型、实机截图、演示视频与设计文档均已按零外部 CDN 静态托管封装，支持桌面端与移动端随时访问。
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="高清大图预览">
+    <button id="lightbox-close" type="button" class="lb-btn lb-close" aria-label="关闭">✕</button>
+    <button id="lightbox-prev" type="button" class="lb-btn lb-prev" aria-label="上一张">‹</button>
+    <button id="lightbox-next" type="button" class="lb-btn lb-next" aria-label="下一张">›</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <h4 id="lightbox-title"></h4>
+        <p id="lightbox-caption"></p>
+        <span id="lightbox-counter" class="lightbox-counter"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/viewer.bundle.js" defer></script>
+</body>
+</html>
